@@ -1,3 +1,6 @@
+> [!important]
+> i dont use github anymore, i moved here: https://codeberg.org/CyberReaper00
+
 # BGWD
 
 BGWD is a benckmark genertor for walking directories, it is built for testing different algorithms and measuring their speed on a deterministic/reproducible amount of directories and files
